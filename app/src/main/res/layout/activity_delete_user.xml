@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    tools:context=".DeleteUser">
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:fontFamily="monospace"
+        android:id="@+id/back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:gravity="center"
+        android:text="back"
+        android:background="@color/black"
+        android:textColor="@color/white"/>
+
+    <EditText
+        android:fontFamily="monospace"
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:gravity="center"
+        android:hint="Write your e-mail adress"
+        android:textColor="@color/white"
+        android:textColorHint="@color/grey"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <EditText
+        android:fontFamily="monospace"
+        android:id="@+id/pass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:gravity="center"
+        android:hint="Write your password"
+        android:textColor="@color/white"
+        android:textColorHint="@color/grey"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:fontFamily="monospace"
+        android:id="@+id/del"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:background="@color/black"
+        android:gravity="center"
+        android:text="delete"
+        android:textColor="#D84315" />
+
+</LinearLayout>

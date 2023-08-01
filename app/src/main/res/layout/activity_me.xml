@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".Me">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/lave"
+        android:background="@color/lavender"
+        android:visibility="invisible"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/white"
+        android:background="@color/white"
+        android:visibility="invisible"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+        <EditText
+            android:fontFamily="monospace"
+            android:id="@+id/crname"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write you name here"
+            android:textColorHint="@color/grey"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:fontFamily="monospace"
+            android:id="@+id/crnick"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write you nickname here"
+            android:textColorHint="@color/grey"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:fontFamily="monospace"
+            android:id="@+id/crage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write you age here"
+            android:textColorHint="@color/grey"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+        <EditText
+            android:fontFamily="monospace"
+            android:id="@+id/crabout"
+            android:text=""
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write something about you here (optional)"
+            android:textColorHint="@color/grey"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:fontFamily="monospace"
+            android:id="@+id/savedinfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Continue"
+            android:textColor="@color/white"
+            android:background="@color/black"
+            android:layout_gravity="center"
+            android:layout_marginTop="100dp"/>
+    </LinearLayout>
+
+</RelativeLayout>

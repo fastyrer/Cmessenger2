@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SettingsColor"
+    android:background="@color/black"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+    >
+
+        <LinearLayout
+            android:layout_marginTop="90dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="center"
+            >
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnchat"
+                android:fontFamily="monospace"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:textColor="@color/white"
+                android:text="color in chat"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_marginLeft="30dp"
+                android:background="@color/black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:elevation="12dp"
+                android:id="@+id/view2"
+                app:cardCornerRadius="40dp"
+                android:innerRadius="0dp"
+                android:shape="ring"
+                android:thicknessRatio="1.9">
+
+                <ImageView
+
+                    android:layout_height="30dp"
+                    android:layout_width="match_parent"
+                    android:id="@+id/colormessage"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true">
+
+                </ImageView>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_marginTop="90dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="center"
+            >
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnmenu"
+                android:fontFamily="monospace"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:textColor="@color/white"
+                android:text="color in menu"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_marginLeft="30dp"
+                android:background="@color/black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:elevation="12dp"
+                android:id="@+id/view3"
+                app:cardCornerRadius="40dp"
+                android:innerRadius="0dp"
+                android:shape="ring"
+                android:thicknessRatio="1.9">
+
+                <ImageView
+
+                    android:layout_height="30dp"
+                    android:layout_width="match_parent"
+                    android:id="@+id/colorbok"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true">
+
+                </ImageView>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="90dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="center"
+            >
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btninter"
+                android:fontFamily="monospace"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:textColor="@color/white"
+                android:text="color interface"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_marginLeft="30dp"
+                android:background="@color/black"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:elevation="12dp"
+                android:id="@+id/view4"
+                app:cardCornerRadius="40dp"
+                android:innerRadius="0dp"
+                android:shape="ring"
+                android:thicknessRatio="1.9">
+
+                <ImageView
+
+                    android:layout_height="30dp"
+                    android:layout_width="match_parent"
+                    android:id="@+id/colorinterface"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true">
+
+                </ImageView>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="100dp"
+            android:text="save settings"
+            android:background="@color/black"
+            android:textColor="@color/white"
+            android:textSize="20dp"
+            android:fontFamily="monospace"/>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

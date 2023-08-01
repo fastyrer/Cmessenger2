@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    tools:context=".Reg">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:gravity="center_horizontal"
+        android:layout_weight="1">
+
+        <TextView
+
+            android:id="@+id/textView7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="E-Mail"
+            android:textAlignment="center"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+
+        <EditText
+            android:textColor="@color/white"
+            android:id="@+id/editTextTextPersonName7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:inputType="textPersonName"
+            tools:ignore="SpeakableTextPresentCheck"
+            android:hint="Write your e-mail here"
+            android:textColorHint="@color/grey"
+            android:padding="10dp"
+            android:fitsSystemWindows="true"
+            android:layout_marginVertical="10dp"
+            android:gravity="center"
+            android:fontFamily="monospace"/>
+
+        <TextView
+            android:fontFamily="monospace"
+            android:id="@+id/textView8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:text="Passowrd"
+            android:textColor="@color/white"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textSize="20sp" />
+
+        <EditText
+            android:fontFamily="monospace"
+            android:textColor="@color/white"
+            android:id="@+id/editTextTextPersonName8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:inputType="textPersonName"
+            tools:ignore="SpeakableTextPresentCheck"
+            android:textColorHint="@color/grey"
+            android:hint="Write your password here"
+            android:fitsSystemWindows="true"
+            android:gravity="center"/>
+        <Button
+            android:fontFamily="monospace"
+            android:id="@+id/recoverypassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="forget the password?"
+            android:background="@color/black"
+            android:textColor="@color/grey"
+            android:textSize="10dp"
+            android:layout_gravity="right"/>
+
+    </LinearLayout>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_horizontal"
+    android:layout_weight="1">
+    <Button
+        android:fontFamily="monospace"
+        android:id="@+id/button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registration"
+        android:padding="10dp"
+        android:background="@color/black"
+        android:textColor="@color/white"
+        android:layout_marginRight="110dp"
+         />
+
+    <Button
+        android:fontFamily="monospace"
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:textColor="@color/white"
+        android:text="Login"
+         />
+</LinearLayout>
+
+
+
+</LinearLayout>
